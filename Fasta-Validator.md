@@ -3,7 +3,7 @@
 Fasta validator look for formating issues and invalid sequences in a file.
 ### Types of validation mode 
 
- - fatsa : look for formating issues and valid dna and protein sequence
+ - fatsa : look for formatting issues and valid dna and protein sequence
  - fasta-dna: validate whether a file has valid dna sequence or not
  - fasta-protein: validates whether a file has valid protein sequence or not
 
