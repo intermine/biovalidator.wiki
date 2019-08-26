@@ -23,7 +23,9 @@
 ```
 
 ## CSV benchmarks
-
+```
+CsvBenchMarks.withApprox100MBFile         ss    5  0.845 ± 0.132   s/op
+```
 ## VCF benchmarks
 ```
  VcfBenchMarks.withApprox100MBFile         ss    5  0.958 ± 0.169   s/op
