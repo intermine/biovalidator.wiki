@@ -9,6 +9,7 @@
 ## Notes
 1. 'Score' field in the benchmarks given the average time spent in Millisecond 
 
+
 ## 1. Fasta Benchmarks
 ```
  Benchmark                              Mode  Cnt  Score   Error  Units
