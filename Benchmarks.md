@@ -9,24 +9,24 @@
 ## Notes
 1. 'Score' field in the benchmarks given the average time spent in Millisecond 
 
-## Fasta Benchmarks
+## 1. Fasta Benchmarks
 ```
  Benchmark                               Mode  Cnt  Score   Error  Units
  FastaBenchMarks.withApprox100mbDNAFile    ss    5  0.307 ± 0.142   s/op
  FastaBenchMarks.withApprox500mbRNAFile    ss    5  1.724 ± 1.072   s/op
 ```
 
-## GFF3 benchmarks
+## 2. GFF3 benchmarks
 ```
  GFFBenchMarks.withApprox100MBFile         ss    5  1.759 ± 0.210   s/op
  GFFBenchMarks.withApprox500mbFile         ss    5  6.322 ± 0.684   s/op
 ```
 
-## CSV benchmarks
+## 3. CSV benchmarks
 ```
 CsvBenchMarks.withApprox100MBFile         ss    5  0.845 ± 0.132   s/op
 ```
-## VCF benchmarks
+## 4. VCF benchmarks
 ```
  VcfBenchMarks.withApprox100MBFile         ss    5  0.958 ± 0.169   s/op
 ```
