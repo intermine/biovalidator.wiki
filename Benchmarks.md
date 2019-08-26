@@ -1,5 +1,3 @@
-# BioValidator benchmarks
-
 ## Benchmarking tool used
 1. [openjdk jmh](https://openjdk.java.net/projects/code-tools/jmh/)
 
